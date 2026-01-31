@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>W T — Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Port<span>folio</span></div>
+            <div class="right">
+                <ul>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+
+
+            </div>
+        </nav>
+    </header>
+    </header>
+
+    <section class="hero">
+        <div>
+            <h1>Hello, I'm <span style="color:#00a8ff;">Wania Tahir</span><br> and i am a<br>
+                <span id="element"></span>
+            </h1><br>
+            <a class="btn" href="#projects">View Projects</a><br><br><br>
+
+            <div class="stats">
+                <div>
+                    <strong>5+</strong>
+                    <p>Projects</p>
+                </div>
+                <div>
+                    <strong>10+</strong>
+                    <p>Designs</p>
+                </div>
+                <div>
+                    <strong>5+</strong>
+                    <p>Tools</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="image-box">
+            <img src="assets/img.png" alt="Your Photo" />
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="box">HTML, CSS, JavaScript</div>
+        <div class="box">Python</div>
+        <div class="box">MongoDB & MySQL (Basics)</div>
+        <div class="box">Figma & Adobe illustor</div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="box"><strong>Travel Guide Chatbot</strong> — built using AI model.</div>
+        <div class="box"><strong>Full-Stack App</strong> — login, admin panel.</div>
+        <div class="box"><strong>Portfolio Website</strong> — clean and responsive.</div>
+    </section>
+
+    <section id="contact">
+        <div class="section-container">
+            <h2>Contact</h2>
+
+            <div class="contact-card">
+                <p>
+                    Email:
+                    <a href="mailto:yourname@email.com">
+                        waniatahir02@gamil.com
+                    </a>
+                </p>
+
+                <p>
+                    LinkedIn:
+                    <a href="https://www.linkedin.com/in/your-id" target="_blank">
+                        www.linkedin.com
+                    </a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <footer>© 2026 Wania Tahir</footer>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['Comuter Science Student', ' Junior Web Developer'],
+            typeSpeed: 50,
+        });
+    </script>
+</body>
+
+</html>
